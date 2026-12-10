@@ -5,7 +5,8 @@ ajustar la dependencia térmica de la viscosidad con la ecuación de Arrhenius y
 de proceso. Es la versión para servidor web del cuaderno de Google Colab ViscoSim-Frutas 1.1.0
 (FIQ-UNAC, 2026) y reproduce sus resultados (ver `tests/`).
 
-**Aplicación en línea:** _(enlace pendiente de despliegue)_
+**Aplicación en línea:** https://viscosim-frutas.streamlit.app  
+**Código fuente:** https://github.com/viscosim-frutas-unac/viscosim-frutas-web (release v2.0.0)
 
 ## Cita
 Carranza, R.; Saez, F.; Mejía, V.; Espinoza, I.; De la Cruz, A. (2026). *ViscoSim-Frutas: evaluación de datos
